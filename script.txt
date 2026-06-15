@@ -1,0 +1,24 @@
+alert("bienvenido a mi pagina wed espero te guste muchisimo");
+
+document.addEventListener('click', function() {
+    document.body.style.backgroundColor="yellow";
+
+});
+
+
+document.addEventListener('click', function() {
+    document.body.style.setProperty('background-color', '#FFF9C4', 'important');
+    
+    
+    const secciones = document.querySelectorAll('section, aside, footer, header');
+    secciones.forEach(sec => {
+        sec.style.setProperty('background-color', 'transparent', 'important');
+    });
+
+    console.log("¡Color  a amarillo!");
+});
+
+
+
+
+
